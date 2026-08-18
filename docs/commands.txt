@@ -1,0 +1,59 @@
+DEVOPS LAB 1 — COMMAND RECORD
+
+Replace <YOUR_...> placeholders with your actual values and add commands
+you execute during the lab.
+
+1. SYSTEM INFORMATION
+
+lsb_release -a
+git --version
+node --version
+npm --version
+java --version
+jenkins --version
+
+2. GIT CONFIGURATION
+
+git config --global user.name "YOUR NAME"
+git config --global user.email "YOUR_EMAIL"
+git config --global --list
+
+3. PROJECT
+
+mkdir -p ~/devops-lab-1
+cd ~/devops-lab-1
+npm install
+npm test
+npm start
+
+4. GIT REPOSITORY
+
+git init
+git status
+git add .
+git commit -m "feat: initialize Express sample application"
+git branch -M main
+git remote add origin <YOUR_GITHUB_REPOSITORY_URL>
+git push -u origin main
+
+5. JENKINSFILE
+
+git add Jenkinsfile
+git commit -m "ci: add Jenkins declarative pipeline"
+git push
+
+6. DOCUMENTATION
+
+git add README.md docs/
+git commit -m "docs: add DevOps lab evidence and observations"
+git push
+
+7. VERIFY HISTORY
+
+git status
+git log --oneline --decorate --graph --all
+
+8. DEPLOYMENT VERIFICATION
+
+ls -la deploy/
+cat deploy/deployment.txt

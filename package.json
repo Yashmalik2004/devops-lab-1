@@ -1,0 +1,15 @@
+{
+  "name": "devops-lab-1",
+  "version": "1.0.0",
+  "description": "Sample Express application for DevOps Lab 1 CI/CD pipeline",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
