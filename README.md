@@ -63,3 +63,8 @@ Capture screenshots of:
 - Successful pipeline
 - Console output
 - Deployment artifact
+
+## Git Version Control Experiment
+
+This repository demonstrates Git-based version control using commits,
+feature branches, merging, and GitHub integration.
